@@ -1,1 +1,112 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="How Lodecut fits long debugging, wide searches and exploratory coding."><title>Use cases and why it exists | Lodecut</title><link rel="canonical" href="https://verbalchainsaw.github.io/VerbalChainsaw/lodecut/research.html"><link rel="icon" href="assets/lodecut-mark.svg"><link rel="stylesheet" href="assets/site.css"><meta property="og:title" content="Lodecut · Cut the noise. Keep the evidence."><meta property="og:description" content="Local terminal evidence recovery for developers and coding agents"><meta property="og:image" content="https://verbalchainsaw.github.io/VerbalChainsaw/lodecut/assets/lodecut-ad.png"></head><body><a class="skip" href="#main">Skip to content</a><header class="bar wrap"><a class="brand" href="index.html"><img alt="" src="assets/lodecut-mark.svg">Lodecut</a><nav aria-label="Lodecut"><a href="index.html">Overview</a><a href="guide.html">Guide</a><a href="evidence.html">Evidence</a><a href="research.html">Use cases</a></nav></header><main id="main" class="wrap"><article class="docs research"><h1>For the questions that emerge mid-investigation.</h1><p>Developers rarely know every relevant detail before a command runs. An agent investigating a failing build might first ask for the exception, then the affected file, then a neighboring line or a prior result. Capturing every original terminal line in the model's immediate context is rarely necessary.</p><h2>Long-running debugging</h2><p>Run the actual commands in your ordinary workflow. Lodecut compares eligible repeated results against the relevant earlier run; unchanged material can be folded while meaningful differences remain visible.</p><h2>Wide searches and exploratory work</h2><p>Broad search results often repeat file paths or other patterns. A reversible view can keep the useful structure visible and leave the exact earlier result available for a narrower follow-up.</p><h2>Stored originals, not an AI summary</h2><p>Lodecut is a local adapter, not another model. Its shortened views use supported formatting, grouping and comparisons. The recall handle gives access to the eligible stored original. A known target may be cheaper to retrieve directly using native tools.</p><h2>Independent tools with different jobs</h2><p>Lodecut manages terminal-result presentation. <a href="https://verbalchainsaw.github.io/Lodestar/">Lodestar</a> independently manages structured project continuity. Neither requires the other; neither is a replacement for the shell, source control or the agent.</p><p><a href="evidence.html">Read the output comparison and boundaries</a> · <a href="guide.html">Install and recover</a></p></article></main><footer class="wrap footer"><strong>Lodecut &middot; independent local terminal evidence adapter</strong><a href="https://github.com/VerbalChainsaw/Lodecut">GitHub</a><a href="../index.html">The Workshop</a></footer></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="How Lodecut works, what evidence measures, limitations and competing tools."><title>Research and comparative evidence | Lodecut</title><link rel="canonical" href="https://verbalchainsaw.github.io/VerbalChainsaw/lodecut/research.html"><link rel="icon" href="assets/lodecut-mark.svg"><link rel="stylesheet" href="assets/site.css"><meta property="og:title" content="Lodecut · Cut the noise. Keep the evidence."><meta property="og:description" content="Local terminal evidence recovery for developers and coding agents"><meta property="og:image" content="https://verbalchainsaw.github.io/VerbalChainsaw/lodecut/assets/lodecut-ad.png"></head><body><a class="skip" href="#main">Skip to content</a><header class="bar wrap"><a class="brand" href="index.html"><img alt="" src="assets/lodecut-mark.svg">Lodecut</a><nav aria-label="Lodecut"><a href="index.html">Overview</a><a href="guide.html">Guide</a><a href="evidence.html">Evidence</a><a href="research.html">Research</a></nav></header><main id="main" class="wrap"><article class="docs research"><h1>Lodecut research: less terminal text, recoverable evidence</h1>
+<h2>Research question</h2>
+<p>Can deterministic views keep useful terminal evidence available without asking the coding model to read the same long output again? Lodecut targets the investigative loop: run a build, inspect failures, change code, run it again, discover which earlier detail matters, and recover that detail. The output of each real producer still matters. The adapter is not a general conversation compressor, project memory system, or replacement for a model.</p>
+<h2>Mechanism and why it helps</h2>
+<ol>
+<li>The host adapter recognizes supported commands or completed eligible results. Small, private-looking, machine-directed, unsupported and unprofitable results can remain raw.</li>
+<li>The Core runs eligible producers through a native wrapper, or receives completed output from the host. It preserves the available exit status and distinctive diagnostics. The original command executes on every run; a repeated view is not a cached execution.</li>
+<li>Deterministic layouts fold repeated lines, group related search rows, or present supported structured views. Repeated tests can show changes instead of another wall of passing records. The algorithms work best when repetition is high and information density is low.</li>
+<li>A stored eligible original has a recovery reference. The adapter verifies the recoverable original before substituting supported views; exact recall and selected line, regex or text queries provide a path back to details. The original can expire according to retention settings, so this is not a permanent backup.</li>
+<li>Session compaction can surface a short list of earlier retained outputs. Core stores evidence locally and needs no remote model, proxy, separate server or upstream engine. Lodestar is independent project memory.</li>
+</ol>
+<p>This is deterministic evidence selection, not semantic equivalence guaranteed for arbitrary output. No claim is made that every detail must remain visible in a shortened view. The value proposition is a useful initial view plus a way to inspect what the view omits.</p>
+<h2>Evidence: separate denominators and editions</h2>
+<table>
+<thead>
+<tr>
+<th>Measurement</th>
+<th style="text-align: right;">Baseline</th>
+<th style="text-align: right;">Presented output</th>
+<th style="text-align: right;">Reduction</th>
+<th>Scope</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.4.0</td>
+<td style="text-align: right;">267,095 tokens</td>
+<td style="text-align: right;">112,341 tokens</td>
+<td style="text-align: right;">57.9%</td>
+<td>376 recorded noisy test/build/lint runs, Claude Code Git Bash replay on Linux</td>
+</tr>
+<tr>
+<td>1.3.0</td>
+<td style="text-align: right;">267,095 tokens</td>
+<td style="text-align: right;">113,057 tokens</td>
+<td style="text-align: right;">57.7%</td>
+<td>Same reported Git Bash replay form</td>
+</tr>
+<tr>
+<td>1.3.0</td>
+<td style="text-align: right;">267,095 tokens</td>
+<td style="text-align: right;">114,320 tokens</td>
+<td style="text-align: right;">57.2%</td>
+<td>Separate Windows PowerShell replay; 344 piped runs</td>
+</tr>
+<tr>
+<td>Context Mode 2.2.24</td>
+<td style="text-align: right;">267,095 tokens</td>
+<td style="text-align: right;">217,055 tokens</td>
+<td style="text-align: right;">18.7%</td>
+<td>Reported comparison on the recorded jobs, not a head-to-head model session</td>
+</tr>
+<tr>
+<td>1.2.1</td>
+<td style="text-align: right;">24,128 tokens</td>
+<td style="text-align: right;">14,579 tokens</td>
+<td style="text-align: right;">39.6%</td>
+<td>Earlier native terminal evidence workload, including measured retrieval cost</td>
+</tr>
+</tbody>
+</table>
+<p>The recorded corpus covers 47 commands across nine language ecosystems and eight states in synthetic projects using real runners; token counts use o200k_base. The 1.4.0 replay reports zero recall mismatches. The Windows 1.3.0 replay also reports zero recall mismatches. These are version-specific measurements, not a prediction of every workload, not complete session tokens, not billing reductions and not real-model task completion. The full original 376 recording dataset is not currently in the public repository; the released reports and scripts allow inspection of methods, but an exact external rerun requires that dataset.</p>
+<p>The earlier 1.2.1 native qualification reports 67/67 matching exits, 3,577/3,577 required facts, 18/18 byte-exact controls and no decoder errors. With 52,972 fresh work tokens and a counterfactual 9,549 additional terminal tokens, the inferred whole-work reduction is 15.27% (cache-inclusive approximately 1.92%); this is counterfactual accounting, not a randomized causal experiment. One deliberately narrow native query took 67 tokens where a broad Lodecut view took 4,225. If the question is known, ask the narrow question.</p>
+<p>Primary records: <a href="https://github.com/VerbalChainsaw/Lodecut/blob/v1.4.0/docs/RELEASE-1.4.0.md">1.4.0</a>, <a href="https://github.com/VerbalChainsaw/Lodecut/blob/v1.4.0/docs/RELEASE-1.3.0.md">1.3.0</a>, <a href="https://github.com/VerbalChainsaw/Lodecut/blob/v1.4.0/docs/TERMINAL-1.2.1.md">1.2.1</a>, <a href="https://github.com/VerbalChainsaw/Lodecut/blob/v1.4.0/docs/LONG-INVESTIGATIONS.md">long investigations</a>, <a href="https://github.com/VerbalChainsaw/Lodecut/blob/v1.4.0/docs/evidence/industry-comparison-20261223.md">historical industry comparison</a>.</p>
+<h2>How to examine the claims yourself</h2>
+<p>Download the checksum-verified Core package for your platform. Install in a disposable agent profile using the <a href="https://github.com/VerbalChainsaw/Lodecut/blob/main/docs/INSTALLATION.md">installation guide</a>. Run a noisy real test command twice in the same folder and session; change one test or make it fail. Compare original output, visible view, exit status, unique error and represented records. Use the printed recall ID to retrieve the original and compare bytes against the saved stream where the host supports exact capture. Check raw bypass and the unmodified machine-directed path. Count original, presented and subsequently retrieved text with the same tokenizer; include all retrieval text. An unchanged repeat must execute the producer again. The repository includes <a href="https://github.com/VerbalChainsaw/Lodecut/blob/main/scripts/create-demo-corpus.py">public synthetic corpus utilities</a> and <a href="https://github.com/VerbalChainsaw/Lodecut/tree/main/scripts/workload-audit">workload audits</a>, separate from the unavailable original recorded dataset.</p>
+<p>A stronger competitive study would run matched, long investigative tasks under stock Codex, Lodecut, upstream RTK, Context Mode and Headroom, controlling model, workload, budget, cache and environment. Measure completion correctness, missing evidence, repeated calls, fresh and cached tokens, recovery overhead and wall time. Do not infer complete-task savings from byte-reduction microbenchmarks.</p>
+<h2>Competitive fit</h2>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Best fit</th>
+<th>Distinct trade-off</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lodecut Core</td>
+<td>Repeated terminal-heavy engineering, debugging and exploratory coding</td>
+<td>Local deterministic views; exact eligible recall; narrow native command coverage and host-specific behavior</td>
+</tr>
+<tr>
+<td><a href="https://github.com/mksglu/context-mode">Context Mode</a></td>
+<td>Broad tool-output retrieval, searchable sandbox/index and context management across agents</td>
+<td>Wider retrieval and indexing surface; its <a href="https://contextmode.ai/docs/engine/benchmarks">engine benchmark</a> reports vendor microbenchmarks on different selected output sizes, not comparable to the table above</td>
+</tr>
+<tr>
+<td><a href="https://github.com/headroomlabs-ai/headroom">Headroom</a></td>
+<td>Compression across broader LLM application, proxy and MCP surfaces</td>
+<td>Type-aware compression and original recovery; no matched task-quality comparison established here</td>
+</tr>
+<tr>
+<td><a href="https://github.com/rtk-ai/rtk">Upstream RTK</a></td>
+<td>CLI output compression across supported command families</td>
+<td>Different engine and integration; output-byte reduction is not a billing measurement</td>
+</tr>
+<tr>
+<td>Stock agent and direct queries</td>
+<td>Small outputs, known target facts, source inspection and machine data</td>
+<td>Often the simplest and cheapest route; no adapter or retained copy required</td>
+</tr>
+</tbody>
+</table>
+<p>Context Mode can be the better tool when broad indexed retrieval is the problem. In historical targeted-fact comparisons, its queries used less text than a broad earlier Lodecut view. Lodecut's advantage is focused: repeated native command execution and recoverable terminal evidence with little additional infrastructure. These tools are not interchangeable, and no overall market-leading performance claim is justified.</p>
+<h2>Platforms and adoption</h2>
+<p>Core 1.5.0 adds a native Linux x64 executable and a separate Bash Codex installer alongside Windows x64. Claude Code has a separate shell adapter; native Linux and Windows installs use independent profiles. Linux accepts a narrower literal shell grammar than Windows PowerShell. Unsupported shell syntax remains with the host. Optional Gemini, Qwen, Copilot CLI and OpenCode adapters depend on their host hook capabilities; Linux live-host coverage for those optional integrations is not established. macOS, ARM packages, every host version and full live-model productivity are not claimed. WSL counts as Linux when running native Linux agent and binary, not when sharing the Windows agent profile.</p>
+<p>The recorded 1.4.0 replay used a Linux-hosted harness, which does not establish that a native 1.4.0 Linux executable builds. The 1.5.0 portability work separates Windows mutex and process handling from native Linux file locks. The 57.9% figure remains historical, not a fresh exhaustive 1.5.0 benchmark. <a href="https://github.com/VerbalChainsaw/Lodecut/blob/main/docs/RELEASE-1.5.0.md">Current release evidence</a> distinguishes package-level native hook verification from actual model sessions.</p>
+<p>MIT licensing for original Core, usable release packages and direct installation instructions lower barriers to trying the software. They do not establish adoption or popularity. Publicly shareable benchmark data, matched live-model tasks, macOS/ARM verification and the remaining host-specific checks are meaningful next steps; no daemon or broader product architecture is necessary just to claim more coverage.</p>
+<h2>Limitations and privacy</h2>
+<p>Lodecut saves output, not secrets from the calling agent. Use raw bypass for private or machine-consumed commands; recognized credential patterns are not a comprehensive detector. Original outputs are held locally subject to retention. Recovery may cost more than a direct query. Small or varied output may see little or no reduction. Lodecut does not change model intelligence, provide durable project memory or promise longer subscription quota.</p>
+<p><a href="https://github.com/VerbalChainsaw/Lodecut/releases/latest">Core downloads</a> | <a href="https://verbalchainsaw.github.io/VerbalChainsaw/lodecut/">Product</a> | <a href="https://github.com/VerbalChainsaw/Lodecut/blob/main/LICENSE">MIT license</a></p></article></main><footer class="wrap footer"><strong>Lodecut &middot; independent local terminal evidence adapter</strong><a href="https://github.com/VerbalChainsaw/Lodecut">GitHub</a><a href="../index.html">The Workshop</a></footer></body></html>
