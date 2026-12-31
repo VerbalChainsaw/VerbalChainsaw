@@ -1,3 +1,60 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Gabriel Steenhoek's workshop: Lodestar, Dot Deck, and Lodecut."><title>Gabriel Steenhoek | The Workshop</title><style>
-:root{color-scheme:dark;--paper:#eee8db;--sub:#bcb5a8;--ink:#111411;--line:#3a4238;--signal:#eab875}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#20291e,var(--ink) 51%);color:var(--paper);font:1rem/1.58 system-ui,sans-serif}main,header,footer{width:min(1100px,calc(100% - 40px));margin:auto}header{padding:21px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;align-items:center}.brand,.stamp{font:.76rem ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase}.brand{color:var(--signal)}a{color:inherit;text-underline-offset:4px}a:focus-visible{outline:2px solid var(--signal);outline-offset:5px}.hero{max-width:780px;padding:clamp(52px,10vw,122px) 0 52px}.hero h1{font:500 clamp(3rem,8.2vw,7rem)/.98 Georgia,serif;letter-spacing:-.065em;margin:.18em 0 .28em}.hero p{max-width:580px;color:var(--sub);font-size:clamp(1rem,1.8vw,1.25rem);margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px;list-style:none;padding:0;margin:0}.card{border:1px solid var(--line);border-top:3px solid var(--signal);padding:22px;min-width:0;background:#151a15;display:flex;flex-direction:column}.card h2{font:500 2rem Georgia,serif;margin:.65em 0 .23em}.card p{color:var(--sub);margin:0 0 1.25em}.card a,.card>span:last-child{margin-top:auto}.stamp{color:var(--signal);line-height:1.5}.card img{display:block;width:100%;height:122px;object-fit:contain;margin:10px 0 0}.icon{width:72px;height:72px}.plate{height:140px;display:grid;place-items:center;border-bottom:1px solid var(--line)}.plate span{font:3.3rem/1 ui-monospace,monospace;color:var(--signal)}footer{color:var(--sub);padding:44px 0;font-size:.9rem}@media(max-width:740px){.cards{grid-template-columns:1fr}.plate{height:110px}}
-</style><header><span class="brand">GS / The Workshop</span><a href="https://github.com/VerbalChainsaw">GitHub profile</a></header><main><section class="hero"><span class="stamp">Gabriel Steenhoek / Selected projects</span><h1>Tools for the messy middle.</h1><p>Pragmatic software for picking up where you left off, checking what actually happened, and finding the important line in a wall of output.</p></section><ul class="cards"><li class="card"><div class="plate" aria-hidden="true"><span>✦</span></div><h2>Lodestar</h2><span class="stamp">Public release · local project continuity</span><p>Keep project decisions, evidence, and handoffs in a local store. Start a fresh coding session without rebuilding the whole story.</p><a href="https://verbalchainsaw.github.io/Lodestar/">Explore Lodestar →</a><br><a href="https://github.com/VerbalChainsaw/Lodestar/releases/latest">Current published release →</a><br><a href="assets/lodestar-ad.png" download>Download product poster</a></li><li class="card"><div class="plate"><img src="dot-deck/assets/dot-deck.svg" alt=""></div><h2>Dot Deck</h2><span class="stamp">Interactive prototype showcase</span><p>A deterministic supervisor for approved AI assignments. It checks explicit evidence rules instead of taking “done” on faith. The demo runs with fictional data.</p><a href="dot-deck/">Try the Dot Deck demo →</a></li><li class="card"><div class="plate"><img src="lodecut/assets/lodecut-mark.svg" alt=""></div><h2>Lodecut</h2><span class="stamp">Core 1.6.0 / MIT / Everywhere</span><p>Reduce repetitive terminal output while retaining eligible originals. For long, messy investigations in agent-assisted coding.</p><a href="lodecut/">Explore Lodecut →</a></li></ul></main><footer>Selected work by Gabriel Steenhoek. Demos are marked separately from released software.</footer></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="VerbalChainsaw's engineering products: Lodestar, Lodecut and OCTA. Verified stable releases and installation guides.">
+  <title>VerbalChainsaw / Engineering Workshop</title>
+  <link rel="stylesheet" href="assets/workshop.css">
+  <script defer src="assets/products.js"></script>
+</head>
+<body>
+  <a class="skip" href="#products">Skip to products</a>
+  <header class="shell bar">
+    <a class="brand" href="./"><span class="brand-mark">VC</span> <span>VERBALCHAINSAW <small>ENGINEERING WORKSHOP</small></span></a>
+    <nav><a href="#products">Products</a><a href="#experiments">Experiments</a><a href="https://github.com/VerbalChainsaw">GitHub</a></nav>
+  </header>
+  <main class="shell">
+    <section class="hero">
+      <p class="eyebrow"><span class="pulse"></span> Product portfolio / Gabriel Steenhoek</p>
+      <h1>Build with context.<br><em>Work with evidence.</em></h1>
+      <p>Three independent tools for the difficult parts of agent-assisted engineering: preserve what matters, cut what repeats, and prove that the work actually works.</p>
+      <a class="primary" href="#products">Explore the products <span aria-hidden="true">&#8595;</span></a>
+    </section>
+    <section id="products" aria-labelledby="product-title">
+      <div class="section-head"><div><p class="eyebrow">01 / Stable releases</p><h2 id="product-title">The toolkit</h2></div><p>Each product works independently. Links always lead to the latest stable GitHub release.</p></div>
+      <div class="cards">
+        <article class="card lodestar">
+          <div class="art"><img src="assets/lodestar-ad.svg" alt="Lodestar product artwork"></div>
+          <div class="card-body"><div class="card-meta"><span>01 / CONTINUITY</span><a class="version" href="https://github.com/VerbalChainsaw/Lodestar/releases/latest" data-repo="Lodestar">v3.1.2</a></div>
+          <h3>Lodestar</h3><p>Keep project decisions, context, evidence and unfinished work in one local store. Resume without rebuilding the story.</p>
+          <ul class="features"><li>Local project memory</li><li>Native agent integration</li><li>Recovery and handoffs</li></ul>
+          <div class="actions"><a class="download" href="https://github.com/VerbalChainsaw/Lodestar/releases/latest">Get Lodestar &#8599;</a><a href="https://verbalchainsaw.github.io/Lodestar/">Guide</a><a href="https://github.com/VerbalChainsaw/Lodestar">Source</a></div></div>
+        </article>
+        <article class="card lodecut">
+          <div class="art art-brand"><img src="lodecut/assets/lodecut-mark.svg" alt=""><div><strong>LODECUT</strong><small>Cut the noise. Keep the evidence.</small></div></div>
+          <div class="card-body"><div class="card-meta"><span>02 / OUTPUT</span><a class="version" href="https://github.com/VerbalChainsaw/Lodecut/releases/latest" data-repo="Lodecut">v1.6.3</a></div>
+          <h3>Lodecut</h3><p>Reduce repetitive terminal output, inspect important changes and recover eligible original evidence without rerunning old commands.</p>
+          <ul class="features"><li>Local output adapter</li><li>Original evidence recovery</li><li>Cross-platform Core</li></ul>
+          <div class="actions"><a class="download" href="https://github.com/VerbalChainsaw/Lodecut/releases/latest">Get Lodecut &#8599;</a><a href="lodecut/">Guide</a><a href="https://github.com/VerbalChainsaw/Lodecut">Source</a></div></div>
+        </article>
+        <article class="card octa">
+          <div class="art"><img src="assets/octa-splash.svg" alt="OCTA: eight engineering instruments"></div>
+          <div class="card-body"><div class="card-meta"><span>03 / ENGINEERING</span><a class="version" href="https://github.com/VerbalChainsaw/OCTA/releases/latest" data-repo="OCTA">v1.2.1</a></div>
+          <h3>OCTA</h3><p>Map a system, isolate faults, prove causal claims, choose repairs and protect the actual outcome. Eight independent skills with one portable setup.</p>
+          <ul class="features"><li>QUADRA core + verification</li><li>Deep Sweep discovery</li><li>Guided installer</li></ul>
+          <div class="actions"><a class="download" href="https://github.com/VerbalChainsaw/OCTA/releases/latest">Get OCTA &#8599;</a><a href="https://github.com/VerbalChainsaw/OCTA/blob/main/docs/INSTALL.md">Install</a><a href="https://github.com/VerbalChainsaw/OCTA">Source</a></div></div>
+        </article>
+      </div>
+    </section>
+    <section id="experiments" class="experiments" aria-labelledby="experiments-title">
+      <div class="section-head"><div><p class="eyebrow">02 / Workshop experiments</p><h2 id="experiments-title">In the lab</h2></div><p>Exploration is labeled separately from published stable software.</p></div>
+      <div class="experiment-grid">
+        <article><img src="dot-deck/assets/dot-deck.svg" alt=""><div><span class="eyebrow">Interactive prototype</span><h3>Dot Deck</h3><p>A deterministic supervisor for approved assignments, with explicit evidence rules.</p><a href="dot-deck/">Try the fictional-data demo &#8599;</a></div></article>
+        <article><span class="experiment-icon" aria-hidden="true">DSH</span><div><span class="eyebrow">Source experiment</span><h3>DSH Auto Team</h3><p>Crew provisioning for DeepSeek Harness. No stable tagged release advertised.</p><a href="https://github.com/VerbalChainsaw/dsh-auto-team">Explore the source &#8599;</a></div></article>
+      </div>
+    </section>
+  </main>
+  <footer class="shell footer"><span>VERBALCHAINSAW / Software for real work.</span><a href="https://github.com/VerbalChainsaw">All public repositories</a></footer>
+</body>
+</html>

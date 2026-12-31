@@ -1,13 +1,22 @@
-# Gabriel Steenhoek
+# Gabriel Steenhoek / VerbalChainsaw
 
-An old-school hardware hacker and software brutalist. I build pragmatic tools for the parts of software work that get messy: resuming a project, supervising a handoff, and finding the important line in a wall of output.
+**Pragmatic tools for developers and coding agents.** I build systems that preserve project context, cut terminal noise and turn engineering claims into reproducible evidence.
 
-## The workshop
+[Explore the product workshop](https://verbalchainsaw.github.io/VerbalChainsaw/)
 
-| Project | What it does | Status |
+## Flagship products
+
+| Product | Why it exists | Get it |
 | --- | --- | --- |
-| [Lodestar](https://verbalchainsaw.github.io/Lodestar/) | Keeps decisions, evidence, and handoffs in a local project store so a fresh coding session can pick up where the last one left off. | [Current published release](https://github.com/VerbalChainsaw/Lodestar/releases/latest) |
-| [Dot Deck](docs/dot-deck/README.md) | A deterministic supervisor for approved AI assignments. It follows explicit rules, checks the required evidence, and can resume or close a task without treating an agent’s “done” as proof. | Prototype showcase |
-| [Lodecut](https://verbalchainsaw.github.io/VerbalChainsaw/lodecut/) | Reduces repetitive terminal output and exact deep-search paths while preserving eligible originals in Codex and Claude Code. Inspect a smaller view and retrieve the exact details without rerunning the command. | [Everywhere Core 1.6.0](https://github.com/VerbalChainsaw/Lodecut/releases/tag/v1.6.0) |
+| **[Lodestar](https://github.com/VerbalChainsaw/Lodestar)** | Local project memory, decisions, evidence and handoffs across coding sessions. | [Latest stable release](https://github.com/VerbalChainsaw/Lodestar/releases/latest) · [Guide](https://verbalchainsaw.github.io/Lodestar/) |
+| **[Lodecut](https://github.com/VerbalChainsaw/Lodecut)** | Reduce repetitive terminal output while retaining recoverable originals and real error evidence. | [Latest stable release](https://github.com/VerbalChainsaw/Lodecut/releases/latest) · [Guide](https://verbalchainsaw.github.io/VerbalChainsaw/lodecut/) |
+| **[OCTA](https://github.com/VerbalChainsaw/OCTA)** | Eight engineering instruments for discovery, causal diagnosis, repair choices, regression checks and actual delivery. | [Latest stable release](https://github.com/VerbalChainsaw/OCTA/releases/latest) · [Installation](https://github.com/VerbalChainsaw/OCTA/blob/main/docs/INSTALL.md) |
 
-[Project showcase](https://verbalchainsaw.github.io/VerbalChainsaw/)
+Release links always point to the most recent published stable version, not an unfinished branch.
+
+## Workshop experiments
+
+- [Dot Deck prototype](docs/dot-deck/README.md): a deterministic supervisor for approved AI assignments. [Try the fictional-data demo](https://verbalchainsaw.github.io/VerbalChainsaw/dot-deck/).
+- [DSH Auto Team](https://github.com/VerbalChainsaw/dsh-auto-team): experimental crew provisioning for the DeepSeek Harness. Source available; no stable tagged release is advertised.
+
+Each project documents its requirements, installation path, verification scope and limitations. Demos and experiments are not production releases.

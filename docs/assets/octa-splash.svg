@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="560" viewBox="0 0 1440 560" role="img" aria-labelledby="title desc">
+<title id="title">OCTA - evidence-driven engineering</title>
+<desc id="desc">Eight evidence-driven engineering methods: four core and four independent verification companions.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101c2d"/><stop offset="1" stop-color="#080e18"/></linearGradient>
+ <linearGradient id="accent" x2="1" y2="0"><stop stop-color="#65e0cb"/><stop offset="1" stop-color="#94b5ff"/></linearGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#25344b" stroke-width="1" opacity=".55"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1440" height="560" rx="22" fill="url(#bg)"/>
+<rect x="1" y="1" width="1438" height="558" rx="21" fill="url(#grid)" opacity=".6" stroke="#34445e"/>
+<path d="M48 48H210M48 48V126M1392 48h-162M1392 48v78M48 512h162M48 512v-78M1392 512h-162M1392 512v-78" fill="none" stroke="#45617a" stroke-width="2"/>
+<g font-family="Segoe UI, Inter, Arial, sans-serif" fill="#e9f1ff">
+<text x="82" y="102" font-size="20" letter-spacing="5" fill="#65e0cb" font-weight="700">EVIDENCE-DRIVEN ENGINEERING  /  V1.2</text>
+<text x="76" y="200" font-size="112" font-weight="800" letter-spacing="8">OCTA</text>
+<path d="M82 222H790" stroke="url(#accent)" stroke-width="3"/>
+<text x="84" y="280" font-size="33" font-weight="600">Map. Isolate. Prove. Decide.</text>
+<text x="84" y="328" font-size="23" fill="#b6c5d9">QUADRA core. Four verification companions.</text>
+<text x="84" y="364" font-size="22" fill="#b6c5d9">Deep Sweep: discover, verify, repair, deliver.</text>
+<g transform="translate(84 425)" font-size="17" letter-spacing=".5" fill="#9cb5c8">
+ <rect x="0" y="-29" width="212" height="51" rx="6" fill="#122b36" stroke="#65e0cb"/>
+ <text x="20" y="3" fill="#65e0cb" font-weight="700">CORE  /  04</text>
+ <rect x="230" y="-29" width="215" height="51" rx="6" fill="#182638" stroke="#91aaff"/>
+ <text x="250" y="3" fill="#aac0ff" font-weight="700">FULL  /  08</text>
+</g>
+</g>
+<g transform="translate(1107 280)">
+ <circle r="193" fill="none" stroke="#35445b" stroke-width="2" stroke-dasharray="3 9"/>
+ <circle r="138" fill="#111b2a" stroke="#465a76" stroke-width="2"/>
+ <path d="M0 -175L124 -124L175 0L124 124L0 175L-124 124L-175 0L-124 -124Z" fill="none" stroke="#557189" stroke-width="2"/>
+ <path d="M0 -175V175M-175 0H175M-124 -124L124 124M124 -124L-124 124" stroke="#3b536b" stroke-width="1.5"/>
+ <rect x="-79" y="-79" width="158" height="158" rx="14" transform="rotate(45)" fill="#142338" stroke="#65e0cb" stroke-width="2"/>
+ <g font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" fill="#e9f1ff">
+  <text y="-9" font-size="48" font-weight="800">08</text><text y="23" font-size="15" fill="#a1b6ca" letter-spacing="3">METHODS</text>
+ </g>
+ <g fill="#65e0cb" stroke="#070f18" stroke-width="4">
+  <circle cy="-175" r="24"/><circle cx="175" r="24"/><circle cy="175" r="24"/><circle cx="-175" r="24"/>
+ </g>
+ <g fill="#91aaff" stroke="#070f18" stroke-width="4">
+  <circle cx="124" cy="-124" r="20"/><circle cx="124" cy="124" r="20"/><circle cx="-124" cy="124" r="20"/><circle cx="-124" cy="-124" r="20"/>
+ </g>
+ <g text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-weight="800" font-size="14" fill="#0b1524">
+  <text y="-170">G</text><text x="175" y="5">L</text><text y="180">C</text><text x="-175" y="5">P</text>
+  <text x="124" y="-119">R</text><text x="124" y="129">E</text><text x="-124" y="129">I</text><text x="-124" y="-119">U</text>
+ </g>
+</g>
+<text x="82" y="508" fill="#8198ad" font-size="14" font-family="Segoe UI,Arial,sans-serif" letter-spacing="2">EVIDENCE FIRST  //  NO MANDATORY RITUAL  //  ACTUAL OUTCOME</text>
+</svg>
